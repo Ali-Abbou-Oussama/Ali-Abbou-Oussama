@@ -65,7 +65,7 @@ Ingénieur en Intelligence Artificielle et Data Science (ESI-SBA), je prépare a
 
 - **[Agria](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : détection du stress hydrique du blé à partir d'images multispectrales de drone par apprentissage contrastif auto-supervisé (SimCLR). AUC-ROC 0,989 ; F1 0,878.
 - **[Satellite Vision AI](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : classification few-shot de scènes de télédétection, sans entraînement, avec CLIP, BLIP-2 et Remote-CLIP sur NWPU-RESISC45, UC-Merced, AID et MLRS-Net.
-- **[Classification de troubles cérébraux sur IRMf : GNN + XAI](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : classification explicable de l'autisme sur ABIDE avec détection de régions par YOLO, graphes causaux de Granger et GATv2.
+
 - **[Slicing LoRaWAN par DQN](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : apprentissage par renforcement profond centralisé pour le slicing réseau LoRaWAN (EU868), comparé à des approches à base de règles et heuristiques.
 - **[Station météo embarquée (STM32)](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : acquisition en temps réel de la température, de l'humidité, de la pression, du vent et des précipitations sur STM32F746G-DISCO, avec stockage SD et écran tactile.
 - **[Codec JPEG en C++](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : compression et décompression JPEG réalisées de zéro (DCT, quantification, RLE, Huffman, gestion de la couleur).
