@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Oussama ALI ABBOU 👋</h1>
+<h1 align="center">Bonjour, je suis Oussama ALI ABBOU 👋</h1>
 
 <p align="center">
-  <b>AI • Data Science • Signal & Image Processing • Remote Sensing • Embedded Systems</b>
+  <b>IA • Data Science • Traitement du signal et des images • Télédétection • Systèmes embarqués</b>
 </p>
 
 <p align="center">
@@ -11,21 +11,21 @@
 
 ---
 
-## About Me
+## À propos
 
-I am an AI & Data Science Engineer (ESI-SBA) currently pursuing a Master's degree in **Signal & Image Processing (Connected Objects track)** at the **University of Poitiers**. I build practical, research-driven solutions at the crossroads of deep learning, computer vision, remote sensing and embedded systems.
+Ingénieur en Intelligence Artificielle et Data Science (ESI-SBA), je prépare actuellement un Master en **Traitement du signal et des images (parcours Objets connectés)** à l'**Université de Poitiers**. Je conçois des solutions concrètes, orientées recherche, à la croisée de l'apprentissage profond, de la vision par ordinateur, de la télédétection et des systèmes embarqués.
 
-- 🎓 State Engineer & Master's degree in AI and Data Science, ESI-SBA (Sidi Bel Abbès, Algeria)
-- 🎓 M1 Signal & Image Processing, University of Poitiers (2026–2027)
-- 🛰️ R&D internship in remote sensing image processing (multispectral / hyperspectral + deep learning) at ASAL / CTS
-- 🔌 Embedded software internship on nanosatellites at ASAL / CDS
-- 🔎 Looking for an **internship / work-study (alternance)** in AI, image processing or embedded systems — open to relocation across France
+- 🎓 Ingénieur d'État et Master en Intelligence Artificielle et Data Science, ESI-SBA (Sidi Bel Abbès, Algérie)
+- 🎓 Master 1 Traitement du signal et des images, Université de Poitiers (2026–2027)
+- 🛰️ Stage R&D en traitement d'images de télédétection (multispectral / hyperspectral + deep learning) à l'ASAL / CTS
+- 🔌 Stage en logiciel embarqué pour nanosatellites à l'ASAL / CDS
+- 🔎 À la recherche d'une **alternance ou d'un stage** en IA, traitement d'images ou systèmes embarqués, mobile dans toute la France
 
 ---
 
-## Tech Stack
+## Compétences techniques
 
-**AI & Deep Learning**
+**IA et apprentissage profond**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
@@ -35,14 +35,14 @@ I am an AI & Data Science Engineer (ESI-SBA) currently pursuing a Master's degre
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 
-**Computer Vision & Vision-Language Models**
+**Vision par ordinateur et modèles vision-langage**
 
 ![CLIP](https://img.shields.io/badge/CLIP-412991?style=flat&logo=openai&logoColor=white)
 ![BLIP-2](https://img.shields.io/badge/BLIP--2-FF6F00?style=flat)
 ![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat&logoColor=black)
 ![ViT](https://img.shields.io/badge/ViT-EE4C2C?style=flat)
 
-**Embedded Systems & Signal Processing**
+**Systèmes embarqués et traitement du signal**
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
@@ -50,7 +50,7 @@ I am an AI & Data Science Engineer (ESI-SBA) currently pursuing a Master's degre
 ![LoRaWAN](https://img.shields.io/badge/LoRaWAN-1B9AAA?style=flat)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat)
 
-**Web & Tools**
+**Web et outils**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -61,17 +61,17 @@ I am an AI & Data Science Engineer (ESI-SBA) currently pursuing a Master's degre
 
 ---
 
-## Featured Projects
+## Projets phares
 
-- **[Agria](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** — Detection of hydric stress in wheat from multispectral UAV imagery using self-supervised contrastive learning (SimCLR). AUC-ROC 0.989, F1 0.878.
-- **[Satellite Vision AI](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** — Training-free few-shot remote sensing scene classification with CLIP, BLIP-2 and Remote-CLIP on NWPU-RESISC45, UC-Merced, AID and MLRS-Net.
-- **[fMRI Brain Disorder Classification: GNN + XAI](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** — Explainable ASD classification on ABIDE using YOLO region detection, Granger causal graphs and GATv2.
-- **[LoRaWAN Slicing with DQN](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** — Centralized deep reinforcement learning for network slicing in LoRaWAN (EU868), compared against rule-based and heuristic baselines.
-- **[Embedded Weather Station (STM32)](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** — Real-time acquisition of temperature, humidity, pressure, wind and rainfall on STM32F746G-DISCO, with SD logging and touch display.
-- **[JPEG Codec in C++](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** — JPEG compression/decompression from scratch (DCT, quantization, RLE, Huffman, color support).
+- **[Agria](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : détection du stress hydrique du blé à partir d'images multispectrales de drone par apprentissage contrastif auto-supervisé (SimCLR). AUC-ROC 0,989 ; F1 0,878.
+- **[Satellite Vision AI](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : classification few-shot de scènes de télédétection, sans entraînement, avec CLIP, BLIP-2 et Remote-CLIP sur NWPU-RESISC45, UC-Merced, AID et MLRS-Net.
+- **[Classification de troubles cérébraux sur IRMf : GNN + XAI](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : classification explicable de l'autisme sur ABIDE avec détection de régions par YOLO, graphes causaux de Granger et GATv2.
+- **[Slicing LoRaWAN par DQN](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : apprentissage par renforcement profond centralisé pour le slicing réseau LoRaWAN (EU868), comparé à des approches à base de règles et heuristiques.
+- **[Station météo embarquée (STM32)](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : acquisition en temps réel de la température, de l'humidité, de la pression, du vent et des précipitations sur STM32F746G-DISCO, avec stockage SD et écran tactile.
+- **[Codec JPEG en C++](https://github.com/Ali-Abbou-Oussama/LIEN-DEPOT)** : compression et décompression JPEG réalisées de zéro (DCT, quantification, RLE, Huffman, gestion de la couleur).
 
 ---
 
-## Let's Connect
+## Me contacter
 
-📧 aliabbo.oussama@gmail.com · 📍 Poitiers, France · 🌍 Open to opportunities across France
+📧 aliabbo.oussama@gmail.com · 📍 Poitiers, France · 🌍 Disponible dans toute la France
